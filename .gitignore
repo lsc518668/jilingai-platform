@@ -1,0 +1,36 @@
+# jilingai-platform mono-repo
+
+# === Dependencies ===
+**/node_modules/
+**/__pycache__/
+**/*.py[cod]
+**/*.egg-info/
+
+# === Build outputs ===
+**/.next/
+**/out/
+**/build/
+**/dist/
+**/dist-ssr/
+
+# === Environment (secrets) ===
+.env
+.env.local
+.env.production
+**/.env
+**/.env.local
+**/.env.production
+
+# === Database & Uploads ===
+**/data/*.db
+**/uploads/
+*.log
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+
+# === OS ===
+.DS_Store
+Thumbs.db
